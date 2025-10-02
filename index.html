@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cube Solver - Solve Any Rubik's Cube</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">ðŸ§© Cube Solver</h1>
+        </div>
+    </header>
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <h2 class="hero-title">Solve Any Rubik's Cube Instantly</h2>
+                <p class="hero-subtitle">Advanced algorithms for 2x2, 3x3, 4x4, and more cube types</p>
+            </div>
+        </section>
+        
+        <section id="solver" class="solver-section">
+            <div class="container">
+                <div class="cube-selector">
+                    <h3>Select Cube Type</h3>
+                    <div class="cube-types">
+                        <button class="cube-type-btn active" data-cube="2x2">
+                            <div class="cube-icon">2Ã—2</div>
+                            <span>Pocket Cube</span>
+                        </button>
+                        <button class="cube-type-btn" data-cube="3x3">
+                            <div class="cube-icon">3Ã—3</div>
+                            <span>Classic Rubik's</span>
+                        </button>
+                        <button class="cube-type-btn" data-cube="4x4">
+                            <div class="cube-icon">4Ã—4</div>
+                            <span>Revenge Cube</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="solver-container">
+                    <div class="cube-input">
+                        <h3>Cube State</h3>
+                        <div class="cube-display" id="cubeDisplay">
+                            <p>Select a cube type to begin</p>
+                        </div>
+                        
+                        <div class="input-controls">
+                            <button id="scrambleBtn" class="btn btn-secondary">Generate Scramble</button>
+                            <button id="solveBtn" class="btn btn-primary">Solve Cube</button>
+                            <button id="resetBtn" class="btn btn-outline">Reset</button>
+                        </div>
+                    </div>
+
+                    <div class="solution-output">
+                        <h3>Solution</h3>
+                        <div id="solutionSteps" class="solution-steps">
+                            <p class="no-solution">Generate a scramble or input cube state to get solution</p>
+                        </div>
+                        <div class="solution-stats" id="solutionStats" style="display: none;">
+                            <div class="stat">
+                                <span class="stat-label">Moves:</span>
+                                <span class="stat-value" id="moveCount">0</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Time:</span>
+                                <span class="stat-value" id="solveTime">0ms</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
